@@ -2,19 +2,27 @@ public class IF {
     public static void main(String[] arg){
         int s = 29;
         if(s>=90){
-            System.out.print("Неймовірно");
+            System.out.println("Неймовірно");
         }
         else if(s>=75){
-            System.out.print("Добре");
+            System.out.println("Добре");
         }
         else if(s>=50){
-            System.out.print("Не погано");
+            System.out.println("Не погано");
         }
         else if(s>=0){
-            System.out.print("Погано");
+            System.out.println("Погано");
         }
         else if(s< 0 || s>100){
-            System.out.print("Невірний бал");
+            System.out.println("Невірний бал");
+        }
+
+        int number = -57;
+        if(number%2==0 && number>=0){
+            System.out.print("Число парне та додатнє");
+        }
+        else{
+            System.out.print("Число не підходить");
         }
     }
 }

@@ -5,6 +5,14 @@ public class WhileLoops {
             System.out.println(number);
             number-=1;
         }
-        System.out.print("Старт!");
+        System.out.println("Старт!\n");
+
+        int number2 = 1;
+        int sum= 0;
+        while(number2<=100){
+            sum+=number2;
+            number2++;
+        }
+        System.out.println("Сума чисел: " + sum);
     }
 }
