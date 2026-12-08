@@ -1,3 +1,3 @@
 # Java-learning
 
-## **Завдання 1. Цикл while** — [WhileLoops.java](src/WhileLoops.java)
+## **Завдання 1. Цикл while** — [README](src/task1-while/README.md)
