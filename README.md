@@ -6,7 +6,6 @@
 ```java
 public class WhileLoops {
     public static void main(String[] args) {
-        // 1. Зворотний відлік від 10 до 1
         int number = 10;
         while (number > 0) {
             System.out.println(number);
@@ -14,7 +13,6 @@ public class WhileLoops {
         }
         System.out.println("Старт!\n");
 
-        // 2. Сума цілих чисел від 1 до 100
         int number2 = 1;
         int sum = 0;
         while (number2 <= 100) {
